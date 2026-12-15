@@ -1,0 +1,35 @@
+schema_version = "1.0.0"
+
+id = "rule_forge"
+version = "1.0.0"
+name = "Rule Forge"
+tagline = "Build 3D structures from EisenScript (.es) rule scripts"
+maintainer = "Drakan <drakan.addons@gmail.com>"
+type = "add-on"
+
+website = "https://github.com/Drakan1955/rule-forge"
+support = "https://github.com/Drakan1955/rule-forge/issues"
+
+tags = ["Add Mesh"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+copyright = [
+  "2026 Drakan",
+]
+
+[permissions]
+files = "Read .es scripts and images, save scripts and exports"
+clipboard = "Paste a script from the clipboard"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "*.pyc",
+  "/.git/",
+  "*.zip",
+  "/NOTES.md",
+]
